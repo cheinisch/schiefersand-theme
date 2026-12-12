@@ -1,39 +1,41 @@
 # Schiefersand
 
-Ein ruhiges, nordisches Theme für Home Assistant in Schiefer, Sand und Salbei, mit **Light** und **Dark**.
+A calm, Nordic theme for Home Assistant in slate, sand and sage, with **light** and **dark** mode.
 
-![Schiefersand Light](images/light.png)
-![Schiefersand Dark](images/dark.png)
+![Schiefersand light](images/light.png)
+![Schiefersand dark](images/dark.png)
 
-Die Karten in den Bildern sind die [Schiefersand Cards](https://github.com/cheinisch/schiefersand-cards),
-die Symbole die [Schiefersand Icons](https://github.com/cheinisch/schiefersand-icons).
+The cards in the images are the [Schiefersand Cards](https://github.com/cheinisch/schiefersand-cards),
+the symbols are the [Schiefersand Icons](https://github.com/cheinisch/schiefersand-icons).
 
-## Voraussetzung
+*Schiefer* is German for slate.
 
-Themes müssen in der `configuration.yaml` eingebunden sein:
+## Requirement
+
+Themes have to be included in `configuration.yaml`:
 
 ```yaml
 frontend:
   themes: !include_dir_merge_named themes
 ```
 
-## Installation über HACS
+## Installation via HACS
 
-1. HACS → ⋮ → **Benutzerdefinierte Repositories**.
-2. `https://github.com/cheinisch/schiefersand-theme` eintragen, Typ **Theme**.
-3. **Schiefersand** herunterladen.
-4. Home Assistant neu starten oder die Aktion `frontend.reload_themes` ausführen.
+1. HACS → ⋮ → **Custom repositories**.
+2. Enter `https://github.com/cheinisch/schiefersand-theme`, type **Theme**.
+3. Download **Schiefersand**.
+4. Restart Home Assistant or run the action `frontend.reload_themes`.
 
-## Von Hand
+## Manual
 
-`themes/schiefersand.yaml` nach `config/themes/` kopieren und die Themes neu laden.
+Copy `themes/schiefersand.yaml` to `config/themes/` and reload the themes.
 
-## Light und Dark
+## Light and dark
 
-Im Benutzerprofil unter **Theme** *Schiefersand* wählen, darunter **Hell**, **Dunkel** oder **Automatisch**.
+In your user profile choose *Schiefersand* under **Theme**, then **Light**, **Dark** or **Auto**.
 
-Die Schrift *Inter* wird genutzt, wenn sie auf dem Gerät vorhanden ist. Sonst greift die Systemschrift.
+The *Inter* font is used if it is available on the device. Otherwise the system font applies.
 
-## Lizenz
+## License
 
-AGPL-3.0, siehe `LICENSE`.
+AGPL-3.0, see `LICENSE`.
