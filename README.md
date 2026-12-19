@@ -2,6 +2,8 @@
 
 A calm, Nordic theme for Home Assistant in slate, sand and sage, with **light** and **dark** mode.
 
+**[Live demo](https://dev.christian-heinisch.de/ha/schiefersand)** – the dashboard in the Schiefersand design, clickable in the browser.
+
 ![Schiefersand light](images/light.png)
 ![Schiefersand dark](images/dark.png)
 
